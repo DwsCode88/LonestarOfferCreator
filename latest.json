@@ -1,8 +1,8 @@
 {
-  "version": "2.30.1",
-  "released": "2026-11-19",
-  "notes": "Works without the website:\n• When the store website is down (no internet, or its database is over its monthly limit) the app stops trying every few seconds and the Tickets tab says so, with ＋ Price cards for a customer, Saved offers and Try again. Scanning, CSVs, the offer, printing, Accept at the counter, Square upload and labels all work as usual\n• Uses the website far less, so its database can sleep: iPad signatures are only checked for 3 hours after Show on iPad, invoice updates every 10 minutes\nSaving the website address / key (Online requests) tries the website again right away, even if it was marked down.",
-  "url": "releases/LonestarOfferCreator-2.30.1.exe",
-  "sha256": "ba2ebcb22c8eb15d0d55accbf5c4a175fc29a4e9117792f1362031d1a10c38d9",
-  "size": 10308096
+  "version": "2.31.0",
+  "released": "2026-12-14",
+  "notes": "Card condition check (Cards screen):\n• 🔍 Check condition on the selected singles, or 🔍 on a card's picture. Works on CardUploader exports (front + back pictures).\n• The app measures centering from the front border and white wear along the back's edges and corners itself (free).\n• With an Anthropic API key (⚙ AI settings in the check window, manager PIN) Claude also looks for scratches, creases and dents — about 1–2¢ a card. Without a key it's measured only, and says so.\n• It only suggests NM / LP / MP / HP / DMG: staff press the condition they agree with. Changing it changes the SKU and scales the market price (LP 85%, MP 70%, HP 50%, DMG 35% of NM) — the card shows \"adj\" so you check the real price; going back restores it.\n• The same pictures are never charged twice. Every check and what staff picked is kept, so the measuring can be tuned; AI settings shows how often the suggestion matched.",
+  "url": "releases/LonestarOfferCreator-2.31.0.exe",
+  "sha256": "0e68f1c81627ebbfcfb8e861e92c11b4e7e71fbc0c1e9388eda505071cdcaf3e",
+  "size": 10401792
 }
